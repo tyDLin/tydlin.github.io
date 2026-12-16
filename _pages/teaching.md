@@ -9,6 +9,8 @@ nav: false
 
 | Semster |||| Course |
 | ----------- |||| ----------- |
+| Spring 2027 |||| [IEOR E8100](https://www1.columbia.edu/cu/bulletin/uwb/subj/IEOR/E8100-20271-002/) - Optimization for Large Language Models (LLMs) |
+| Spring 2027 |||| [ORCS E4529](https://doc.sis.columbia.edu/subj/ORCS/E4529-20271-001/) - Reinforcement Learning |
 | Fall 2025 |||| [IEOR E4007](https://doc.sis.columbia.edu/subj/IEOR/E4007-20253-001/) - Optimization Models & Methods for Financial Engineering |
 | Spring 2025 |||| [IEOR E8100](https://doc.sis.columbia.edu/subj/IEOR/E8100-20251-004/) - Topics in Network Games |
 | Spring 2025 |||| [EEOR E6616](https://doc.sis.columbia.edu/subj/EEOR/E6616-20251-001/) - Convex Optimization |
