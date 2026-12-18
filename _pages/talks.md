@@ -7,7 +7,6 @@ nav: false
 
 | Year |||| Host |
 | ----------- |||| ----------- |
-| 2027 |||| IEOR Colloquium (Spring), Columbia University |
 | 2027 |||| AI, Society and Governance Workshop, Paris, France |
 | 2026 |||| Statistics Colloquium, University of Toronto |
 | 2026 |||| INFORMS Annual Meeting in San Francisco |
